@@ -1,0 +1,117 @@
+"""name=input("Enter the name: ")
+age=int(input("enter the age: "))
+print("My name is "+name,end="")
+print(" and my age is ",age)"""
+"""radius=int(input("enter the radius: "))
+area=3.14*radius**2
+print("Area of the circle is ",area)"""
+"""mass=int(input("enter the mass: "))
+vel=int(input("enter the velocity: "))
+mom=mass*vel
+print("Momentum is ",mom)"""
+
+"""hourly_wage=int(input("Enter the hourly wage of the person: "))
+reg_hour=int(input("enter the regular hours: "))
+overtime=int(input("enter the overtime hours: "))
+overtime_pay=overtime*1.5*hourly_wage
+weekly_wage=hourly_wage*reg_hour+overtime_pay
+print("Total weekly pay is ",weekly_wage)"""
+"""from math import sqrt
+x1=int(input())
+x2=int(input())
+y1=int(input())
+y2=int(input())
+x=x2-x1
+y=y2-y1
+dis=x**2+y**2
+res=sqrt(dis)
+print("result is ",res)"""
+"""a=int(input())
+b=int(input())
+c=int(input())
+if a==b==c:
+    print ("Equilateral ")
+else:
+    print("Not Equilateral ")"""
+"""a=int(input())
+b=int(input())
+c=int(input())
+hyp=max(a,b,c)
+if hyp==a:
+    s1,s2=b,c
+elif hyp==b:
+    s1,s2=a,c
+else:
+    s1,s2=a,b 
+if hyp**2==(s1**2+s2**2):  
+    print("Right Triangle")
+else:
+    print("Not a right Triangle ")"""
+"""mon=input()
+if mon=="february":
+    print("The number of days is 28")
+elif mon=="january" or mon=="march" or mon=="may" or mon=="july" or mon=="august" or mon=="october" or mon=="december":
+    print("The number of days is 31")
+elif mon=="april" or mon=="june" or mon=="september" or mon=="november":
+    print("The number of days is 30")"""
+"""teststring=input()
+for i in teststring:
+    print(ord(i),end=" ")"""
+"""n=int(input())
+for i in range(1,n+1):
+    print(i**3)"""
+"""n=int(input())
+i=1
+while n>0:
+    i=i*n
+    n=n-1
+print(i)"""
+"""num=int(input())
+sum=d=0
+while num>0:
+    rem=num%10
+    sum=sum+rem
+    d=rem+d*10
+    num=num//10
+print(d)
+print(sum)"""
+"""n=int(input())
+for i in range(n+1):
+    if i%2==0:
+        print("even number:",i)
+    else:
+        print("odd number:",i)"""
+"""n=int(input())
+for i in range(1,n+1):
+    for j in range(1,i):
+        print(j,end="")
+    print()"""
+"""for num in range(2,1000):
+    count=0 
+    for i in range(1,num+1):
+        if num%i==0:
+            count+=1
+    if count==2:
+        print(num,end=" ")"""
+"""for i in range(100,1001):
+    if i%9==0:
+        print(i,end=" ")"""
+"""n=int(input())
+for i in range(1,n+1):
+    if n%i==0:
+        for j in range(2,i):    
+            if i%j==0:
+                break
+        else:
+            if i!=1:
+                print(i,end=" ")"""
+"""import math
+n=int(input())
+x=int(input())
+y=0
+for i in range(n):
+    y+=((-1)**i)*(x**(2*i))/math.factorial(2*i)
+print(y)"""
+
+    
+
